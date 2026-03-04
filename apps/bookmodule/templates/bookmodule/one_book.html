@@ -1,0 +1,11 @@
+{% extends "layouts/base.html" %} 
+{% load static %} 
+{% block title %} One book {% endblock title %} 
+{% block content %}  
+<a href="{% url 'books.list_book' %}">Go Back</a>
+<h1>Details of Book1</h1>
+<h2>رسائل من القران</h2>
+<h2>Author: ادهم شرقاوي</h2>
+<p><strong> رسائل من القران </strong> رحلة روحانية وتأملية في آيات الله، يقدّم خلالها إضاءات وحكماً إيمانية بأسلوب بسيط، عميق، وشاعري. يركز الكتاب على الجوانب التربوية والوجدانية للآيات لربط القارئ بالله، وتهدئة النفس، وتصحيح مفاهيم الحياة.</p>
+<img src="{% static 'book1.jpg' %}" alt="Book1 img desc" width="200" height="200">
+{% endblock content %}
